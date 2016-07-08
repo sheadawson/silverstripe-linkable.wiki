@@ -1,5 +1,3 @@
-## Add fontawesome picker
-
 Install Fontawesome Icon Picker Addon
 ```
 composer require thisisbd/silverstripe-fontawesome-iconpickerfield
